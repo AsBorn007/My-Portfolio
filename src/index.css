@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+:root {
+  /* Background */
+  --bg-black: #060E1F;
+  --bg-navy: #0A1628;
+  --bg-deep: #0D1E3A;
+
+  /* Colors */
+  --blue: #1A6FD4;
+  --cyan-blue: #00B8E6;
+  --teal: #00C9A7;
+  --green: #00D97E;
+  --green-light: #2EE87A;
+  --neon-cyan: #00F0FF;
+
+  /* Text */
+  --text-cyan: #4DD9F0;
+  --text-white: #C8F0F8;
+  --bracket-cyan: #00D4F5;
+  --silver: #8899BB;
+
+  /* Gradients */
+  --grad-main: linear-gradient(135deg, #1A6FD4, #00B8E6, #00C9A7, #2EE87A);
+  --grad-btn: linear-gradient(135deg, #1A6FD4, #00C9A7);
+  --grad-text: linear-gradient(135deg, #00B8E6, #00C9A7, #2EE87A);
+  --grad-bg: linear-gradient(135deg, #060E1F, #0A1628, #0D1E3A);
+
+  /* Glass */
+  --glass: rgba(0,180,230,0.05);
+  --glass-border: rgba(0,200,230,0.12);
+  --glass-hover: rgba(0,200,230,0.09);
+
+  /* Font */
+ --font: 'Space Grotesk', sans-serif;
+  --mono: 'Courier New', monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-black);
+  color: var(--text-white);
+  font-family: var(--font);
+}
