@@ -1,9 +1,9 @@
 
 import { portfolioData } from "../../Data/StaticData.js"
-import TackStackCards from "../tackStackCards.jsx"
+import TackStackCards from "../TackStackCards.jsx"
 
 const TechStack = () => {
-     const { techStack } = portfolioData;
+     const { techStack } = portfolioData; 
   const {eyebrow, title , description } = techStack;
   return (
     <div className=" px-5 py-10 text-white sm:px-8 lg:pt-25">
